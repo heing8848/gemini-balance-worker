@@ -1,0 +1,15 @@
+name = "gemini-balance"
+main = "Dockerfile"
+compatibility_date = "2024-01-01"
+
+[vars]
+# Environment variables will be set during deployment
+# These are just examples of what you might need
+DATABASE_TYPE = "sqlite"
+SQLITE_DATABASE = "/tmp/gemini_balance.db"
+
+[build]
+dockerfile = "Dockerfile"
+
+[placement]
+mode = "smart"
